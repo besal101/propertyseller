@@ -1,0 +1,1 @@
+export { UnitDetailView } from "./UnitDetailView";
